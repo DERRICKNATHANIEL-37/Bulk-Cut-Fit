@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gym Supplements & Accessories | PowerFit</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        /* Additional styling for products page */
+        .products-container {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+            gap: 30px;
+            padding: 40px;
+            max-width: 1400px;
+            margin: 0 auto;
+        }
+
+        .product-card {
+            background: rgba(255, 255, 255, 0.05);
+            border-radius: 15px;
+            overflow: hidden;
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+
+        .product-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 10px 25px rgba(0, 255, 255, 0.2);
+        }
+
+        .product-image {
+            width: 100%;
+            height: 250px;
+            object-fit: cover;
+            border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+        }
+
+        .product-info {
+            padding: 20px;
+        }
+
+        .product-title {
+            font-size: 2.5rem;
+            margin-bottom: 10px;
+            color: #d60036;
+        }
+
+        .product-category {
+            display: inline-block;
+            background: rgba(255, 255, 255, 0.721);
+            padding: 5px 10px;
+            border-radius: 20px;
+            font-size: 0.8rem;
+            margin-bottom: 15px;
+        }
+
+        .product-price {
+            font-size: 1.8rem;
+            color: #b4068b;
+            margin: 15px 0;
+        }
+
+        .product-description {
+            margin-bottom: 20px;
+            line-height: 1.5;
+            color: #0d29b3;
+            text-transform: uppercase;
+        }
+
+        .add-to-cart {
+            background: linear-gradient(to right, #013340, #ff0000);
+            color: #000;
+            border: none;
+            padding: 12px 25px;
+            border-radius: 30px;
+            cursor: pointer;
+            font-weight: bold;
+            width: 100%;
+            transition: all 0.3s ease;
+            text-transform: uppercase;
+        }
+
+        .add-to-cart:hover {
+            transform: scale(1.05);
+            box-shadow: 0 5px 15px rgb(0, 0, 0);
+            text-transform: uppercase;
+        }
+         .page-title {
+            text-align: right;
+            font-size: 3rem;
+            color: #b624b8bc;
+            margin: 40px 0;
+            text-shadow: 0 0 10px rgba(255, 0, 0, 0.5);
+            text-transform: uppercase;
+        }
+
+        @media (max-width: 768px) {
+            .products-container {
+                grid-template-columns: 1fr;
+                padding: 20px;
+            }
+            
+            .page-title {
+                font-size: 2rem;
+            }
+        }
+   
+
+    </style>
+</head>
+<body>
+    <!-- Navigation would go here -->
+    <div class="premium-heading-box">
+<h1 class="page-title">Our Premium Products</h1>
+    </div>
+    
+    
+    <div class="products-container">
+        <!-- Whey Protein -->
+        <div class="product-card">
+            <img src="https://images.unsplash.com/photo-1680265158261-5fd6ba5d9959?q=80&w=735&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt="Whey Protein" class="product-image">
+            <div class="product-info">
+                <h3 class="product-title">Premium + Standard Whey protein</h3>
+                <span class="product-category">Protein</span>
+                <p class="product-description">36g of high-quality whey protein to support muscle recovery and growth. Low in fat and carbs.</p>
+                <div class="product-price">₹4999/kg</div>
+                <button class="add-to-cart">Add to Cart</button>
+            </div>
+        </div>
+        <div class="product-card">
+            <img src="https://images.unsplash.com/photo-1693996046865-19217d179161?q=80&w=2070&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt="Whey Protein" class="product-image">
+            <div class="product-info">
+                <h3 class="product-title">Gold Standard Whey Protein</h3>
+                <span class="product-category">Protein</span>
+                <p class="product-description">24g of high-quality whey protein to support muscle recovery and growth. Low in fat and carbs.</p>
+                <div class="product-price">₹3999/kg</div>
+                <button class="add-to-cart">Add to Cart</button>
+            </div>
+        </div>
+
+        <div class="product-card">
+            <img src="https://images.unsplash.com/photo-1704650311481-a3cd10c5b3fb?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt="Whey Protein" class="product-image">
+            <div class="product-info">
+                <h3 class="product-title">Silver Standard Whey Protein</h3>
+                <span class="product-category">Protein</span>
+                <p class="product-description">18g of high-quality whey protein to support muscle recovery and growth. Low in fat and carbs.</p>
+                <div class="product-price">₹2199/kg</div>
+                <button class="add-to-cart">Add to Cart</button>
+            </div>
+        </div>
+        <div class="product-card">
+            <img src="https://media.istockphoto.com/id/2177709259/photo/flaming-whey-protein-bodybuilding-supplement-container-tub-white-background.jpg?s=1024x1024&w=is&k=20&c=8NmcG-L2zuzOxsVHBgBH0owgdRthCQX1pKwDDcq4LtM=" alt="Whey Protein" class="product-image">
+            <div class="product-info">
+                <h3 class="product-title">Muscle Blaze Whey Protein</h3>
+                <span class="product-category">Protein</span>
+                <p class="product-description">22g of high-quality whey protein to support muscle recovery and growth. Low in fat and carbs.</p>
+                <div class="product-price">₹2499/kg</div>
+                <button class="add-to-cart">Add to Cart</button>
+            </div>
+        </div>
+        <!-- Fish Oil -->
+        <div class="product-card">
+            <img src="https://plus.unsplash.com/premium_photo-1661319040604-af98142bd517?q=80&w=1171&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt="Fish Oil" class="product-image">
+            <div class="product-info">
+                <h3 class="product-title">Omega-3 Fish Oil(Supplements)</h3>
+                <span class="product-category">Health</span>
+                <p class="product-description">High potency fish oil with 1000mg EPA/DHA per serving to support heart and joint health.</p>
+                <div class="product-price">$24.99</div>
+                <button class="add-to-cart">Add to Cart</button>
+            </div>
+        </div>
+
+        <!-- Creatine -->
+        <div class="product-card">
+            <img src="https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b" alt="Creatine" class="product-image">
+            <div class="product-info">
+                <h3 class="product-title">Creatine Monohydrate</h3>
+                <span class="product-category">Performance</span>
+                <p class="product-description">Pure creatine monohydrate to increase strength, power and muscle mass. 5g per serving.</p>
+                <div class="product-price">$19.99</div>
+                <button class="add-to-cart">Add to Cart</button>
+            </div>
+        </div>
+
+        <!-- Multivitamins -->
+        <div class="product-card">
+            <img src="https://images.unsplash.com/photo-1587854692152-cbe660dbde88" alt="Multivitamins" class="product-image">
+            <div class="product-info">
+                <h3 class="product-title">Complete Multivitamin</h3>
+                <span class="product-category">Health</span>
+                <p class="product-description">Comprehensive multivitamin with 23 essential vitamins and minerals for overall health.</p>
+                <div class="product-price">$19.99</div>
+                <button class ="add-to-cart">Add to Cart</button>
+            </div>
+        </div>
+        <br>
+    
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+       
